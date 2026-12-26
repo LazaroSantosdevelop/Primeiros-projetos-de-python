@@ -1,0 +1,6 @@
+nome = input('Qual é o seu nome: ')
+idade = int(input('Qual a sua idade: '))
+cidade = input('Em qual cidade você mora: ')
+print(f'O seu nome é {nome}')
+print(f'Você tem {idade} anos, ou {idade * 12} meses')
+print(f'Você mora na cidade de {cidade} ')
